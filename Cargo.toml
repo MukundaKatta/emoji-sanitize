@@ -1,0 +1,15 @@
+[package]
+name = "emoji-sanitize"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Normalize or strip emoji-related Unicode (presentation selectors, variation selectors, zero-width joiners) from text before LLM input. Zero deps."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/emoji-sanitize"
+homepage = "https://github.com/MukundaKatta/emoji-sanitize"
+documentation = "https://docs.rs/emoji-sanitize"
+readme = "README.md"
+keywords = ["emoji", "unicode", "sanitize", "vs16", "zwj"]
+categories = ["text-processing"]
+exclude = [".github/*", "target/*"]
